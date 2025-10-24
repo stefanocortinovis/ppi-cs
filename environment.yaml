@@ -1,0 +1,22 @@
+name: ppi_cs-env
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - ipykernel
+  - matplotlib
+  - numpy
+  - jax
+  - joblib
+  - jupyterlab
+  - pandas
+  - pre-commit
+  - scikit-learn
+  - scipy
+  - tqdm
+  - pip
+  - pip:
+    - quadax
+    - ppi-python
+    - --editable ./
