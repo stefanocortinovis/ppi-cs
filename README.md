@@ -1,6 +1,6 @@
 # Anytime-valid, Bayes-assisted, Prediction-Powered Inference
 
-This repository contains code for [Anytime-valid, Bayes-assisted, Prediction-Powered Inference](https://arxiv.org/abs/2505.18000).
+This repository contains code for [Anytime-valid, Bayes-assisted, Prediction-Powered Inference](https://arxiv.org/abs/2505.18000). Accepted at NeurIPS 2025.
 
 ## Requirements
 
